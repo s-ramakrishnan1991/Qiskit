@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PushQuantum_Qiskit_Fall_Fest_2025
 
 We host here the Notebooks for the Qiskit Fall Fest 2025 hosted by PushQuantum.
@@ -19,3 +20,7 @@ Please keep in mind that we are just learning like you do and do all this stuff 
 
 
 
+=======
+# Qiskit
+Quantum Computing - Basics
+>>>>>>> main
